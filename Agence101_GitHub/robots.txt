@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yanncrea-hash.github.io/Agence/sitemap.xml
